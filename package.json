@@ -1,0 +1,1 @@
+{"description":"SERV Graph agent that reasons about irrigation data purchases and pays through Kite Passport x402 sessions","license":"MIT","name":"seedledger","private":true,"scripts":{"demo":"node src/demo.js","test":"node --test"},"type":"module","version":"0.1.0"}
